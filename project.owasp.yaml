@@ -1,0 +1,19 @@
+audience:
+  - builder
+leaders:
+  - name: Chetan Karande
+    email: chetan.karande@owasp.org
+    github: ckarande
+level: 2
+name: OWASP Node.js Goat
+pitch: Description for OWASP Node.js Goat
+repositories:
+  - name: www-project-node.js-goat
+    url: https://github.com/OWASP/www-project-node.js-goat
+    description: OWASP Foundation Web Repository
+tags:
+  - custom-tag-1
+  - custom-tag-2
+  - custom-tag-3
+type: code
+website: https://owasp.org/www-project-node.js-goat
